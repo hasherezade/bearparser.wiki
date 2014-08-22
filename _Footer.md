@@ -1,1 +1,1 @@
-~hasherezade (hshrzd.wordpress.com), 2014~
+~hasherezade (http://hshrzd.wordpress.com), 2014~
