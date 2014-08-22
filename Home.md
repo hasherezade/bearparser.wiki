@@ -156,7 +156,7 @@ Entry 0:
 [034E] Hint :	[0000 _] 
 ------
 </pre>
-Preview at chosen address:
+Preview at chosen offset:
 <pre>
 $ hR
 raw: 0
