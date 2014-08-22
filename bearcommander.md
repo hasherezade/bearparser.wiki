@@ -91,6 +91,10 @@ wrapperNum: 12
 [02A8] GuardFlags :	[00000500 _]
 </pre>
 As you see, values are displayed with some character at the end, like: V, v, r, _<br/>
+i. e. <br/>
+<pre>
+[028C] SecurityCookie : [004010AC <b>V</b>] 
+</pre>
 Here is the explanation:<br/>
 <pre>
 V - Virtual Address (VA)
