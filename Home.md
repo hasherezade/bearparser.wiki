@@ -24,4 +24,4 @@ You can test it running the commander:<br/>
 <pre>
 ./commander/bearcommander [optional: path to exe]<br/>
 </pre>
-More about <b>bearcommander</b>: https://github.com/hasherezade/bearparser/wiki/bearcommander
+More about <b>bearcommander</b>:<br/> https://github.com/hasherezade/bearparser/wiki/bearcommander
