@@ -29,7 +29,7 @@ bearcommander
 ===
 <b>WARNING: Commander is <u>very</u> basic tool, used only for the purpose of testing the library capabilities.<br/>
 It's not a fully functional tool - or at least not yet!</b><br/>
-Type <whatever> to see all commands, i.e<br/>
+Type [whatever] to see all commands, i.e<br/>
 <pre>
 $ ?
 No such command
@@ -45,7 +45,7 @@ fdump 	- Dump chosen wrapper into a file
 hR 	- Fetch content by Raw address - HEX
 hV 	- Fetch content by Virtual address - HEX
 info 	- Exe Info
-q 	- Quit
+<b>q 	- Quit</b>
 rs 	- Resource Info
 rsrcs 	- List Resource Types
 rstrings 	- Print Strings from resources
