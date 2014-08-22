@@ -90,6 +90,14 @@ wrapperNum: 12
 [02A4] GuardCFFunctionCount :	[00000006 _] 
 [02A8] GuardFlags :	[00000500 _]
 </pre>
+As you see, values are displayed with some character at the end, like: V, v, r, _<br/>
+Here is the explanation:<br/>
+<pre>
+V - Virtual Address (VA)
+v - Relative Virtual Address (RVA)
+r - Raw Offset
+_ - not an offset (none of the above)
+</pre>
 Some wrappers have subentries, you can dump them using <i>edump</i>
 <pre>
 $ edump
