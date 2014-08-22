@@ -55,4 +55,42 @@ Contains:
 </pre>
 Use <i>dump</i> command to see the details of particular structure,<br/>
 i.e.<br/> 
-<pre>dump 12</pre> - dumps LdConfig
+<pre>
+$ dump 
+[ 0] DOS Hdr
+[ 1] File Hdr
+[ 2] Optional Hdr
+[ 3] Data Directory
+[ 4] Section Hdrs
+[ 5] Imports
+[12] LdConfig
+wrapperNum: 12
+------
+	[LdConfig] size: 0x5c fieldsCount: 25
+
+[0250] Size :	[0000005C _] 
+[0254] TimeDateStamp :	[00000000 _] 
+[0258] MajorVersion :	[0000 _] 
+[025A] MinorVersion :	[0000 _] 
+[025C] GlobalFlagsClear :	[00000000 _] 
+[0260] GlobalFlagsSet :	[00000000 _] 
+[0264] CriticalSectionDefaultTimeout :	[00000000 _] 
+[0268] DeCommitFreeBlockThreshold :	[00000000 _] 
+[026C] DeCommitTotalFreeThreshold :	[00000000 _] 
+[0270] LockPrefixTable :	[00000000 V] 
+[0274] MaximumAllocationSize :	[00000000 _] 
+[0278] VirtualMemoryThreshold :	[00000000 _] 
+[027C] ProcessHeapFlags :	[00000000 _] 
+[0280] ProcessAffinityMask :	[00000000 _] 
+[0284] CSDVersion :	[0000 _] 
+[0286] Reserved :	[0000 _] 
+[0288] EditList :	[00000000 V] 
+[028C] SecurityCookie :	[004010AC V] 
+[0290] SEHandlerTable :	[00000000 V] 
+[0294] SEHandlerCount :	[00000000 _] 
+[0298] GuardCFCheckFunctionPtr :	[004010B4 V] 
+[029C] Reserved2 :	[00000000 _] 
+[02A0] GuardCFFunctionTable :	[004010B9 V] 
+[02A4] GuardCFFunctionCount :	[00000006 _] 
+[02A8] GuardFlags :	[00000500 _]
+</pre>
