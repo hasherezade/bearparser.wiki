@@ -94,3 +94,42 @@ wrapperNum: 12
 [02A4] GuardCFFunctionCount :	[00000006 _] 
 [02A8] GuardFlags :	[00000500 _]
 </pre>
+Some wrappers have subentries, you can dump them using <i>edump</i>
+<pre>
+$ edump
+[ 0] DOS Hdr
+[ 1] File Hdr
+[ 2] Optional Hdr
+[ 3] Data Directory
+[ 4] Section Hdrs
+[ 5] Imports
+[12] LdConfig
+wrapperNum: 5
+------
+	[Imports] size: 0x3c fieldsCount: 2
+
+[02D5] kernel32.dll :	[00001120 _] [00000000 _] [00000000 _] [00001180 _] [00001160 _] 
+[02E9] msvcrt.dll :	[00001128 _] [00000000 _] [00000000 _] [0000118D _] [00001168 _] 
+------
+Dump subentries of Index: 1
+------
+	[msvcrt.dll] size: 0x14 fieldsCount: 5
+
+[02E9] OriginalFirstThunk :	[00001128 v] 
+[02ED] TimeDateStamp :	[00000000 _] 
+[02F1] Forwarder :	[00000000 _] 
+[02F5] NameRVA :	[0000118D v] 
+[02F9] FirstThunk :	[00001168 v] 
+------
+------
+	[msvcrt.dll] entriesCount: 1
+
+Entry 0:
+------
+	[[msvcrt.dll].printf] size: 0x4 fieldsCount: 4
+
+[0328] Original Thunk :	[0000114E v] 
+[0368] Thunk :	[0000114E v] 
+[034E] Hint :	[0000 _] 
+------
+</pre> 
