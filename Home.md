@@ -29,9 +29,32 @@ bearcommander
 ===
 <b>WARNING: Commander is <u>very</u> basic tool, used only for the purpose of testing the library capabilities.<br/>
 It's not a fully functional tool - or at least not yet!</b><br/>
+Type <whatever> to see all commands, i.e<br/>
+<pre>
+$ ?
+No such command
+Available commands: 17
+Rv 	- Convert: RAW -> RVA
+Vr 	- Convert: RVA -> RAW
+cR 	- Fetch content by Raw address
+cV 	- Fetch content by Virtual address
+cl 	- Clear chosen wrapper
+dump 	- Dump chosen wrapper info
+edump 	- Dump wrapper entries
+fdump 	- Dump chosen wrapper into a file
+hR 	- Fetch content by Raw address - HEX
+hV 	- Fetch content by Virtual address - HEX
+info 	- Exe Info
+q 	- Quit
+rs 	- Resource Info
+rsrcs 	- List Resource Types
+rstrings 	- Print Strings from resources
+secR 	- Section by RAW
+secV 	- Section by RVA
+</pre>
 Sample usage:<br/>
 <pre>
-hshrzd@kali:~/mytest/build$ ./commander/bearcommander
+hshrzd@kali:~/re-bear/build$ ./commander/bearcommander
 Starting...
 Path to executable: /home/hshrzd/vm_shared/corkami_samples/exe/cfbogus.exe
 Type: PE
