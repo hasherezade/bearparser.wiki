@@ -192,3 +192,15 @@ Found in Resources: 18, wrappers: 1
 [9818C] Children :	[02D4 _] 
 ------
 </pre>
+Strings from Resources can be listed all together like this:
+<pre>
+$ rstrings
+Total: 6
+[   9798e] [26] Refresh (F5)
+[   979aa] [10] Jump
+[   979ca] [28] Find (Ctrl+F)
+[   97a02] [22] Properties
+[   97a18] [32] Delete (Ctrl+D)
+[   97a3c] [28] Save (Ctrl+S)
+$ 
+</pre>
