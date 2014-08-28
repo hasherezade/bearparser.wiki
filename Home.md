@@ -12,7 +12,7 @@ Requires:
 Sneak preview
 ===
 <b>If you don't want to build</b>, but just see it in action, here is a daily build (experimental!!!)<br/>
-<p>http://hasherezade.net/bcmd.zip</p>
+http://hasherezade.net/bcmd.zip<br/>
 platform: Windows, 32bits:<br/>
 requires: Microsoft Visual C++ 2010 Redistributable Package</br>
 
