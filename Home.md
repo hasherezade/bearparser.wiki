@@ -9,10 +9,10 @@ Requires:
 + Qt4 Core<br/>
 + cmake http://www.cmake.org/<br/>
 
-Don't want to build?
+Sneak preview
 ===
 If you don't want to build, but just see it in action, here is a daily build (experimental!!!)
-platform: Windows, 32bits:
+platform: Windows, 32bits:<br/>
 http://hasherezade.net/bcmd.zip
 
 How to build (example step-by-step):
