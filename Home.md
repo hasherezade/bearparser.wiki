@@ -9,15 +9,6 @@ Requires:
 + Qt4 Core<br/>
 + cmake http://www.cmake.org/<br/>
 
-Sneak preview
-===
-<b>If you don't want to build</b>, but just see it in action, here is a daily build (experimental!!!)<br/>
-http://hasherezade.net/bcmd.zip<br/>
-platform: Windows, 32bits:<br/>
-requires: Microsoft Visual C++ 2010 Redistributable Package</br>
-
-
-
 How to build (example step-by-step):
 ===
 <pre>
@@ -34,3 +25,10 @@ You can test it running the commander:<br/>
 ./commander/bearcommander [optional: path to exe]<br/>
 </pre>
 More about <b>bearcommander</b>:<br/> https://github.com/hasherezade/bearparser/wiki/bearcommander
+
+Sneak preview
+===
+<b>If you don't want to build</b>, but just see it in action, here is a daily build of <b>bearcommander</b>(experimental!!!)<br/>
+http://hasherezade.net/bcmd.zip<br/>
+platform: Windows, 32bits:<br/>
+requires: Microsoft Visual C++ 2010 Redistributable Package</br>
