@@ -28,7 +28,7 @@ More about <b>bearcommander</b>:<br/> https://github.com/hasherezade/bearparser/
 
 Sneak preview
 ===
-<b>If you don't want to build</b>, but just see it in action, here is a daily build of <b>bearcommander</b> (experimental!!!)<br/>
+<b>If you don't want to build</b>, but just see it in action, here is a sample build of <b>bearcommander</b> (experimental!!!)<br/>
 http://hasherezade.net/bcmd.zip<br/>
 platform: Windows, 32bits:<br/>
 requires: Microsoft Visual C++ 2010 Redistributable Package</br>
