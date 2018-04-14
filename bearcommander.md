@@ -12,8 +12,8 @@ Vr 	- Convert: RVA -> RAW
 cR 	- Fetch content by Raw address
 cV 	- Fetch content by Virtual address
 cl 	- Clear chosen wrapper
-dump 	- Dump chosen wrapper info
-edump 	- Dump wrapper entries
+winfo 	- Print chosen wrapper info
+einfo 	- Print wrapper entries
 fdump 	- Dump chosen wrapper into a file
 hR 	- Fetch content by Raw address - HEX
 hV 	- Fetch content by Virtual address - HEX
@@ -52,7 +52,7 @@ Contains:
 Use <i>dump</i> command to see the details of particular structure,<br/>
 i.e.<br/> 
 <pre>
-$ dump 
+$ winfo 
 [ 0] DOS Hdr
 [ 1] File Hdr
 [ 2] Optional Hdr
@@ -104,7 +104,7 @@ _ - not an offset (none of the above)
 </pre>
 Some wrappers have subentries, you can dump them using <i>edump</i>
 <pre>
-$ edump
+$ einfo
 [ 0] DOS Hdr
 [ 1] File Hdr
 [ 2] Optional Hdr
