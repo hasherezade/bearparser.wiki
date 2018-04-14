@@ -23,6 +23,6 @@ make
 Done!
 You can test it running the commander:<br/>
 <pre>
-./commander/bearcommander [optional: path to exe]<br/>
+./commander/bearcommander [optional: path to exe]
 </pre>
 More about <b>bearcommander</b>:<br/> https://github.com/hasherezade/bearparser/wiki/bearcommander
