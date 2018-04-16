@@ -49,7 +49,7 @@ Contains:
 [ 5] Imports
 [12] LdConfig
 </pre>
-Use <i>dump</i> command to see the details of particular structure,<br/>
+Use `winfo` command to see the details of particular structure,<br/>
 i.e.<br/> 
 <pre>
 $ winfo 
@@ -102,7 +102,7 @@ v - Relative Virtual Address (RVA)
 r - Raw Offset
 _ - not an offset (none of the above)
 </pre>
-Some wrappers have subentries, you can dump them using <i>edump</i>
+Some wrappers have subentries, you can dump them using `einfo`
 <pre>
 $ einfo
 [ 0] DOS Hdr
