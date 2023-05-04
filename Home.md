@@ -8,17 +8,16 @@ Requires:
 + Qt5 Core<br/>
 + cmake http://www.cmake.org/<br/>
 
-How to build:
-===
+#  How to build:
 
-### Prerequisites
+##  Prerequisites
 
 Install: 
 1. [Git](https://git-scm.com/downloads)
 2. [CMake](https://cmake.org/download/)
 3. [Qt 5](https://www.qt.io/download) 
 
-### Clone the repository
+##  Clone the repository
 
 (On Windows, run Git Bash first.)
 
@@ -28,9 +27,9 @@ git clone https://github.com/hasherezade/bearparser.git
 
 Now you have the latest sourcecode in `bearparser` directory.
 
-### Build the source code
+##  Build the source code
 
-On Linux:
+###  On Linux:
 
 ```
 cd bearparser
