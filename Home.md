@@ -1,8 +1,3 @@
-bearparser
-==========
-
-Portable Executable parsing library<br/>
-
 #  How to build:
 
 ##  Prerequisites
