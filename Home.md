@@ -42,4 +42,6 @@ You can test it running the commander:
 ./build/bearcommander [optional: path to exe]
 ```
 
-More about <b>bearcommander</b>:<br/> https://github.com/hasherezade/bearparser/wiki/bearcommander
+#  How to run:
+
++  [bearcommander](https://github.com/hasherezade/bearparser/wiki/bearcommander) - a command-line tool using Bearparser
