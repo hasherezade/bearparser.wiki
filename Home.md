@@ -42,6 +42,10 @@ You can test it running the commander:
 ./build/bearcommander [optional: path to exe]
 ```
 
+###  On Windows:
+
+`TODO`
+
 #  How to run:
 
 +  [bearcommander](https://github.com/hasherezade/bearparser/wiki/bearcommander) - a command-line tool using Bearparser
