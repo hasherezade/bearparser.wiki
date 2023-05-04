@@ -3,11 +3,6 @@ bearparser
 
 Portable Executable parsing library<br/>
 
-Requires:
-+ Qt5 SDK<br/>
-+ Qt5 Core<br/>
-+ cmake http://www.cmake.org/<br/>
-
 #  How to build:
 
 ##  Prerequisites
