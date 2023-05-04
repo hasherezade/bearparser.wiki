@@ -44,7 +44,7 @@ You can test it running the commander:
 
 ###  On Windows:
 
-`TODO`
+`// TODO`
 
 #  How to run:
 
